@@ -1,1 +1,4 @@
 theme: jekyll-theme-minimal
+
+# Lets iPhones open ManifestIt links in the app
+include: [".well-known"]
