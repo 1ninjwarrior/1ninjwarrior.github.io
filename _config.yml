@@ -1,2 +1,4 @@
 # Lets iPhones open ManifestIt links in the app
 include: [".well-known"]
+# Keeps the class page heading as it was
+title: 1ninjwarrior.github.io
