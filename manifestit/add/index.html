@@ -14,7 +14,7 @@
 main{width:100%;max-width:340px}img{width:96px;height:96px;border-radius:22px}
 h1{font:800 30px/1.15 ui-rounded,-apple-system,system-ui,sans-serif;margin:24px 0 8px;overflow-wrap:anywhere}p{color:var(--soft);margin:0 0 28px}
 a.go{display:block;padding:16px;border-radius:999px;background:var(--go);color:#fff;font-weight:700;text-decoration:none}a.go:active{transform:scale(.98)}a.go:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-small{display:block;margin-top:20px;color:var(--soft);font-size:15px}[hidden]{display:none}
+small{display:block;margin-top:20px;color:var(--soft);font-size:15px}[hidden]{display:none!important}
 </style></head><body><main>
 <img src="icon.png" alt="">
 <h1 id="t">Add a friend on ManifestIt</h1>
@@ -27,6 +27,6 @@ function show(){var h="";try{h=decodeURIComponent(location.hash.slice(1))}catch(
 var ok=/^[a-z0-9._]{3,20}$/.test(h),go=document.getElementById("go");
 document.getElementById("t").textContent=ok?"Follow @"+h:"Add a friend on ManifestIt";
 document.getElementById("p").textContent=ok?"See their goals and cheer them on. They’ll need to say yes first.":"This link is missing a name. Ask your friend to send it again.";
-go.hidden=!ok;if(ok)go.href="manifestit://add/"+h}
+go.hidden=!ok;go.href=ok?"manifestit://add/"+h:"#"}
 show();addEventListener("hashchange",show)
 </script></body></html>
